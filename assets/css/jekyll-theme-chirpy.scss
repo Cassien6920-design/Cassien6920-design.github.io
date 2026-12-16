@@ -1,0 +1,32 @@
+---
+---
+
+/* prettier-ignore */
+@use 'main
+{%- if jekyll.environment == 'production' -%}
+  .bundle
+{%- endif -%}
+';
+
+/* Custom typography */
+body {
+  font-family: Georgia, serif;
+}
+
+.content {
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: Georgia, serif;
+}
+
+#main-wrapper h1 {
+  font-size: 32px;
+}
+
+pre, code {
+  font-family: Menlo, monospace;
+  font-size: 15px;
+}
